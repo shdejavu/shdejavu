@@ -35,12 +35,9 @@ For the complete academic profile, selected publications, scientific highlights,
 
 ## Featured public work
 
-- [shdejavu.github.io](https://github.com/shdejavu/shdejavu.github.io): personal academic website and public research homepage.
-- [magmatdb](https://github.com/shdejavu/magmatdb): magnetic-materials database tooling and resources.
-- [lacopb](https://github.com/shdejavu/lacopb): public resources related to La-Co-Pb compound discovery.
-- [MLpotential](https://github.com/shdejavu/MLpotential): machine-learning potential materials-science resources.
+- [CMS project website](https://ml-amd.github.io/): project website for machine-learning accelerated materials discovery.
+- MLAMD database: coming soon.
 
 ## Current themes
 
 I am especially interested in closed-loop materials discovery: generating candidates, learning from first-principles calculations, testing physical mechanisms, and using the results to guide the next round of search.
-
